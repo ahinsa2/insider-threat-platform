@@ -1,0 +1,35 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Node.js
+node_modules/
+
+# ML artifacts
+app/ml/artifacts/
+*.joblib
+*.pkl
+
+# VS Code
+.vscode/
+
+# Database
+*.db
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Blockchain build files
+artifacts/
+cache/
+
+# Testing
+.pytest_cache/
