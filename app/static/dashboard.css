@@ -1,0 +1,19 @@
+body {
+  background-color: #f4f6f9;
+}
+
+.login-body {
+  min-height: 100vh;
+  background-color: #1c1f26;
+}
+
+.login-card {
+  width: 360px;
+}
+
+/* Bootstrap has no built-in "high" tier color between warning and danger --
+   adding one rather than reusing warning/danger and losing the distinction
+   between High and Critical severity at a glance. */
+.bg-orange {
+  background-color: #fd7e14 !important;
+}

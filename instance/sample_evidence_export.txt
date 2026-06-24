@@ -1,0 +1,10 @@
+Exported Activity Report
+Employee: Marcus Webb (EMP004)
+Period: last 30 days
+
+Summary:
+- 22 after-hours access events
+- 11 USB events, total volume 26800 MB
+- 11 sensitive resource accesses (source_code_repo, payroll_db, finance_reports)
+
+Conclusion: pattern consistent with planned data exfiltration.
