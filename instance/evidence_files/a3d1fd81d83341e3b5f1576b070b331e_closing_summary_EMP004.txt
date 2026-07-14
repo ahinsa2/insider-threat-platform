@@ -1,0 +1,7 @@
+Investigation Closing Summary
+Case: Marcus Webb (EMP004)
+Disposition: confirmed_insider_threat
+
+This document is the official sealed record of the evidence reviewed during
+this investigation, hashed and anchored to the blockchain at the time of
+collection.
